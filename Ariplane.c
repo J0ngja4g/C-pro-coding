@@ -1,7 +1,6 @@
 #include<stdio.h>
 int main(){
 	float pressure,quantity,area,weight;
-	printf("");
 	printf("pls input quantity of wheel : ");
 	scanf("%f",&quantity);
 	printf("\n");
@@ -29,5 +28,8 @@ int main(){
 	else if(weight == 0) {
 					 weight= quantity* area*pressure;
 					printf("Weight of Airplane = %f \n" ,weight);
+	}
+	else if(pressure !=0 && quantity != 0 && area !=0 && weight !=0){
+		printf("There is no value that is 0, meaning there is no value to be found.");
 	}
 }
